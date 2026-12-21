@@ -1,0 +1,38 @@
+DROPSYNC DJ MUSIC MANAGEMENT SYSTEM
+END USER LICENSE AGREEMENT
+
+Copyright (c) 2026 KarmaTech. All rights reserved.
+
+Please read this agreement before installing DropSync. By installing or using DropSync you agree to it. If you do not agree, do not install or use DropSync.
+
+1. OWNERSHIP
+DropSync, including its program files, design, artwork, the DropSync name and the DropSync logo, is owned by KarmaTech and is protected by copyright and other intellectual property laws. DropSync is licensed to you, not sold.
+
+2. WHAT YOU MAY DO
+You may install and use DropSync on computers you own or control, for managing your own music library.
+
+3. WHAT YOU MAY NOT DO
+You may not, and may not let anyone else:
+  a. copy, share, sell, rent, lend, sublicense or otherwise distribute DropSync, except by pointing others to KarmaTech to get their own copy;
+  b. modify, adapt, translate or create works based on DropSync;
+  c. reverse engineer, decompile, disassemble or otherwise try to obtain DropSync's source code, except where the law expressly allows it despite this restriction;
+  d. remove, hide or change any copyright notice, trademark, logo or the name KarmaTech in DropSync;
+  e. rebrand DropSync, or present it, or any part of it, as the work of anyone other than KarmaTech.
+
+4. YOUR MUSIC AND DATA
+DropSync works with music files on your own computer. Your files and your library stay on your computer; DropSync does not upload them. Crash reports are only sent if you choose to send them, and you can read each report before sending it.
+
+5. THIRD-PARTY COMPONENTS
+DropSync includes open-source components that are licensed by their own authors under their own licenses. Those licenses, listed in "Third-Party Notices.txt" in the DropSync program folder, apply to those components, and nothing in this agreement limits your rights under them.
+
+6. NO WARRANTY
+DropSync is provided "as is", without warranty of any kind. KarmaTech does not guarantee that DropSync is free of errors or that it will not affect your files. Keep your own backups of your music.
+
+7. LIMITATION OF LIABILITY
+To the fullest extent the law allows, KarmaTech is not liable for any loss of data, files, profits or any indirect or consequential damages arising from the use of, or inability to use, DropSync.
+
+8. ENDING THIS AGREEMENT
+This agreement ends automatically if you break any of its terms. When it ends, you must uninstall DropSync and delete every copy you have.
+
+9. CONTACT
+Questions about this agreement: djkarma@karmaunderground.pro

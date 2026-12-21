@@ -16,8 +16,11 @@ Open the **[latest release](../../releases/latest)** and download the file for y
 | --- | --- |
 | Windows 10 or 11 (64-bit) | `DropSync-Setup-…-windows.exe` |
 | Mac with an Apple M1, M2, M3 or newer chip, macOS 14 Sonoma or newer | `DropSync-…-macos-apple-silicon.dmg` |
+| Mac with an Intel processor, macOS 10.14 Mojave or newer | `DropSync-…-macos-intel.dmg` |
 
-Not sure which Mac you have? Apple menu › About This Mac shows the chip and macOS version. Older Intel Macs aren't supported yet.
+Not sure which Mac you have? Apple menu › About This Mac shows the chip (or processor) and macOS version.
+An Apple-chip Mac on macOS 13 or older can use the Intel version (macOS runs it through Rosetta), or update macOS for free.
+Macs on macOS 10.13 High Sierra or older aren't supported.
 
 ## Installing on Windows
 
@@ -34,7 +37,7 @@ To remove it: Settings › Apps › Installed apps › DropSync › Uninstall. Y
 1. Double-click the downloaded `.dmg`, then drag **DropSync** onto the **Applications** folder.
 2. Open DropSync. The first time, macOS says it can't check the app (it asks this once for apps from outside the App Store):
    - **macOS 15 or newer:** click **Done**, open **System Settings › Privacy & Security**, scroll down, click **Open Anyway** next to DropSync and confirm.
-   - **macOS 14:** right-click (or Control-click) DropSync in Applications, choose **Open**, then **Open** again.
+   - **macOS 14 or older:** right-click (or Control-click) DropSync in Applications, choose **Open**, then **Open** again.
 
 ## First start
 
